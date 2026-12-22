@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.bak
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+PLC-Sim/docs/product_manual/_build/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and runtime output
+.env
+*.local.json
+*.log
+PLC-Sim/extracted/
+PLC-Sim/data/uploads/
+PLC-Sim/data/runtime/
+PLC-Sim/VERSION
+Modbus-Sim/packaging/vendor/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.WeDrive
+
+# InoProShop local/runtime files
+*.autosave
+*.opt
+~project.protect
+.impeccable/review/
+PLC-Sim/vendor/inoproshop-mcp/bundle.min.js

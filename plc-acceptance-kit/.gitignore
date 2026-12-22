@@ -1,0 +1,9 @@
+reports/*
+!reports/.gitkeep
+.pytest_cache/
+__pycache__/
+*.egg-info/
+build/
+dist/
+artifacts/
+*.spec

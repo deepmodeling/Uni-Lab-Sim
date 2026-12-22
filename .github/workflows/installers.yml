@@ -19,6 +19,7 @@ jobs:
         with:
           sparse-checkout: |
             PLC-Sim
+            assets/brand
             .github/workflows
       - uses: actions/setup-python@v5
         with:

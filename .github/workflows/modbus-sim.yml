@@ -5,10 +5,12 @@ on:
     branches: [main]
     paths:
       - 'Modbus-Sim/**'
+      - '.github/workflows/modbus-sim-installers.yml'
       - '.github/workflows/modbus-sim.yml'
   pull_request:
     paths:
       - 'Modbus-Sim/**'
+      - '.github/workflows/modbus-sim-installers.yml'
       - '.github/workflows/modbus-sim.yml'
   workflow_dispatch:
 
@@ -20,7 +22,7 @@ jobs:
         with:
           sparse-checkout: |
             Modbus-Sim
-            .github/workflows/modbus-sim.yml
+            .github/workflows
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'

@@ -5,10 +5,14 @@ on:
     branches: [main]
     paths:
       - 'PLC-Sim/**'
+      - 'assets/brand/**'
+      - '.github/workflows/installers.yml'
       - '.github/workflows/deploy.yml'
   pull_request:
     paths:
       - 'PLC-Sim/**'
+      - 'assets/brand/**'
+      - '.github/workflows/installers.yml'
       - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
@@ -19,11 +23,12 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      # 仓库另外的大型资料部署用不到，只拉 PLC-Sim 和测试会校验的 workflow 配置
+      # 测试同时读取品牌源文件和安装包工作流。
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
             PLC-Sim
+            assets/brand
             .github/workflows
       - uses: actions/setup-python@v5
         with:
